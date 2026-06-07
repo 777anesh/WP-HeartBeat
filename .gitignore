@@ -1,0 +1,19 @@
+.env
+.env.local
+.env.*.local
+node_modules/
+.next/
+dist/
+*.log
+.DS_Store
+
+# Supabase
+.supabase/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+Thumbs.db

@@ -1,0 +1,20 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/uptime",
+      "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/cron/pagespeed",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/cron/monthly-reports",
+      "schedule": "0 8 * * *"
+    },
+    {
+      "path": "/api/cron/forms",
+      "schedule": "0 */6 * * *"
+    }
+  ]
+}
